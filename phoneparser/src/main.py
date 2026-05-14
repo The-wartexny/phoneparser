@@ -1,5 +1,3 @@
-from colorama import *
-
 # imports
 try:
     from .core import get_data

@@ -9,10 +9,10 @@ git clone https://github.com/The-wartexny/phoneparser.git
 cd phoneparser
 ```
 
-or install to pip
+or pip install
 
 ```bash
-pip install phoneparser
+pip install ru-phone-parser
 ```
 
 ## fast start
@@ -21,7 +21,7 @@ pip install phoneparser
 import phoneparser
 
 parser = phoneparser.PhoneParser()
-print(parser.parse('79272097409'))
+print(parser.parse('79161234567'))
 ```
 
 ## batch processing
@@ -44,8 +44,8 @@ for number, info in results.items():
 parser = PhoneParser()
 
 # Первый запрос — загрузка из базы
-result1 = parser.parse('79272097409')
+result1 = parser.parse('79275842018')
 
 # Второй запрос с тем же номером — из кэша (быстрее)
-result2 = parser.parse('79272097409')
+result2 = parser.parse('78123334455')
 ```

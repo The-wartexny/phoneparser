@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ru-phone-parser"
+version = "1.0.2"
+authors = [
+    { name = "wartexny" },
+]
+keywords = ["phone", "parser", "russia", "phonenumbers", "mobile", "operator"]
+description = "library for get operation and region to phone number Russia"
+readme = "README.MD"
+license = "MIT"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+requires-python = ">=3.7"
+dependencies = ["phonenumbers>=8.13"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["phoneparser", "phoneparser.*"]
+
+[tool.setuptools.package-data]
+"phoneparser" = ["data/*.json"]
+"phoneparser.src" = ["*.py"]
